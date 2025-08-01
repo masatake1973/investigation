@@ -1,0 +1,6 @@
+conda create -n invest_env python=3.10
+
+管理者
+admin
+1234
+
